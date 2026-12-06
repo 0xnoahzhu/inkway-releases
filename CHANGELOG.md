@@ -2,6 +2,11 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.4 - 2026-12-06
+
+- Settings › Core: saved overrides show as one line beside the tabs ("1 override saved · Show changes · Undo all"), and Show changes opens right under it
+- The Core sidebar is just the sections now (the config card is gone)
+
 ## 0.10.3 - 2026-12-06
 
 - Glass has no shadows: the GO menu icons, the GO button, cards and buttons are flat in Glass, while Solid keeps its ink shadows
