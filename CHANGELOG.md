@@ -2,6 +2,10 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.7 - 2026-12-06
+
+- Taskbar control: moves aside immediately when notification-area icons are added or removed instead of overlapping new tray icons
+
 ## 0.10.6 - 2026-12-06
 
 - Settings › Core: the page no longer scrolls; the section list and the panel scroll separately, and a section keeps its title in view while its options scroll
