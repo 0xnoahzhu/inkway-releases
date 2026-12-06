@@ -2,6 +2,13 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.0 - 2026-12-05
+
+- New Glass material (Settings › General › Appearance): the window sits on Mica, and cards and buttons turn into frosted glass with a thin rim, a soft shadow and a light line along the top
+- Two sliders tune it: Transparency (how much shows through) and Blur (how soft things behind the cards get); both stay in place, dimmed, while Solid is picked
+- In the light theme, glass cards stay milky with a soft ink edge so they read clearly against a light background
+- Solid stays the default and looks exactly as before
+
 ## 0.9.9 - 2026-12-01
 
 - Adopted official mihomo `GLOBAL` group semantics in Global mode: switching to Global mode preserves `GLOBAL`'s own selection (any proxy group, individual node, or `DIRECT` / `REJECT`) instead of forcing `Select`, with full support across Home, Proxies, Status Bar, Mini Window, Tray Menu, Connections, and Routes
