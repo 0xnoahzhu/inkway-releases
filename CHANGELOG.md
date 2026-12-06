@@ -2,6 +2,11 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.6 - 2026-12-06
+
+- Settings › Core: the page no longer scrolls; the section list and the panel scroll separately, and a section keeps its title in view while its options scroll
+- An ⓘ after each section title explains how changes reach the running core
+
 ## 0.10.5 - 2026-12-06
 
 - Fixed a blank page (e.g. Settings) and paused live updates after minimizing Inkway and restoring it from the taskbar
