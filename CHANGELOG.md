@@ -2,6 +2,11 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.3 - 2026-12-06
+
+- Glass has no shadows: the GO menu icons, the GO button, cards and buttons are flat in Glass, while Solid keeps its ink shadows
+- Settings › Core: the config card only shows which profile the settings are laid over (Reload and Open folder stay on the Config page), and the note explains that changes apply to the running core on their own
+
 ## 0.10.2 - 2026-12-05
 
 - Menus and drop-downs read clearly in light Glass again (the profile menu, Add profile and the subscription interval picker showed white text on white)
