@@ -2,6 +2,11 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.2 - 2026-12-05
+
+- Menus and drop-downs read clearly in light Glass again (the profile menu, Add profile and the subscription interval picker showed white text on white)
+- Settings › Core: the profile it works on is a small card in the sidebar with Reload and Open folder, and Version & updates comes last in the list
+
 ## 0.10.1 - 2026-12-05
 
 - Glass now covers every page: Proxies, Connections, Rules, Routes, Traffic, Logs, Config and Settings get frosted cards, tables and fields with thin rims and soft shadows
