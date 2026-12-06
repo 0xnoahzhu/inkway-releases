@@ -2,6 +2,15 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.1 - 2026-12-05
+
+- Glass now covers every page: Proxies, Connections, Rules, Routes, Traffic, Logs, Config and Settings get frosted cards, tables and fields with thin rims and soft shadows
+- The light theme reads clearly in Glass: outlines, switches and chips stay visible, and the Transparency and Blur sliders have a clear track
+- The tray menu stays solid enough to read in Glass
+- Switching back to Solid restores every page exactly
+- Updating asks inline: "Update to …" turns into Later / Update and restart right in place, with a one-line note on what happens, instead of a large confirm banner
+- The Core settings tab is tidier: the profile it works on sits beside the tabs, the version lives only in Version & updates, and update dots are no longer cut off
+
 ## 0.10.0 - 2026-12-05
 
 - New Glass material (Settings › General › Appearance): the window sits on Mica, and cards and buttons turn into frosted glass with a thin rim, a soft shadow and a light line along the top
