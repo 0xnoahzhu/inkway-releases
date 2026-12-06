@@ -2,6 +2,10 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.5 - 2026-12-06
+
+- Fixed a blank page (e.g. Settings) and paused live updates after minimizing Inkway and restoring it from the taskbar
+
 ## 0.10.4 - 2026-12-06
 
 - Settings › Core: saved overrides show as one line beside the tabs ("1 override saved · Show changes · Undo all"), and Show changes opens right under it
