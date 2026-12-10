@@ -2,6 +2,10 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.11 - 2026-12-10
+
+- Tray icon: reliably appears when Inkway starts at Windows sign-in (including elevated TUN logon tasks) and automatically recovers after Explorer or taskbar re-initialization
+
 ## 0.10.10 - 2026-12-10
 
 - In-app updates: Inkway now hands over the running mihomo core across client-only updates without interrupting active connections, while still stopping the core immediately whenever Inkway is closed
