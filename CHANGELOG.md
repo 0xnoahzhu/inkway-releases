@@ -2,6 +2,12 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.12 - 2026-12-10
+
+- Taskbar control: added cross-app slot coordination and drag-to-swap so multiple compatible taskbar pills automatically line up without overlapping, glide aside smoothly when dragged across each other, and remember their order across restarts
+- Settings & updates: eliminated vertical page jitter while downloading app or mihomo core updates by updating progress in place and preserving scroll position
+- Routes & Traffic: eliminated periodic UI flickering and Glass-mode opaque flashes during live connection and usage refreshes by updating metrics, rows, and charts incrementally in place and applying Glass before paint
+
 ## 0.10.11 - 2026-12-10
 
 - Tray icon: reliably appears when Inkway starts at Windows sign-in (including elevated TUN logon tasks) and automatically recovers after Explorer or taskbar re-initialization
