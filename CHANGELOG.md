@@ -2,6 +2,10 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.8 - 2026-12-10
+
+- Taskbar control: the hover card now follows the Glass material without a hard offset shadow, and the "Hide the taskbar control" switch in the right-click menu is no longer clipped at its rounded ends
+
 ## 0.10.7 - 2026-12-06
 
 - Taskbar control: moves aside immediately when notification-area icons are added or removed instead of overlapping new tray icons
