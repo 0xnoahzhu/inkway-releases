@@ -2,6 +2,10 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.16 - 2026-12-10
+
+- Live ink across the app: the logo's route line in the title bar and the mini window now traces with live traffic, and each page's header icon keeps doing its own move, like the GO menu; it all holds still while the window is hidden or when Windows animation effects are off
+
 ## 0.10.15 - 2026-12-10
 
 - Settings: the Theme choices now read Auto, Light, Dark; Auto (formerly System) comes first and still follows Windows, and existing settings carry over unchanged
