@@ -2,6 +2,11 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.13 - 2026-12-10
+
+- Taskbar control: the splat's route line now traces itself like a pulse with live traffic, a slow beat for a trickle and quicker as downloads speed up, and holds still when idle, off, in Direct mode, or when Windows animation effects are off; it runs on the compositor, so it costs nothing while still
+- GO menu: each page icon inks itself in as the fan opens, and the icon you hover or tab to keeps tracing until you move on
+
 ## 0.10.12 - 2026-12-10
 
 - Taskbar control: added cross-app slot coordination and drag-to-swap so multiple compatible taskbar pills automatically line up without overlapping, glide aside smoothly when dragged across each other, and remember their order across restarts
