@@ -2,6 +2,12 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.10 - 2026-12-10
+
+- In-app updates: Inkway now hands over the running mihomo core across client-only updates without interrupting active connections, while still stopping the core immediately whenever Inkway is closed
+- Performance: eliminated UI freezes on button and tab clicks by sharing compiled Glass blur effects, avoiding nested button backdrop blurs, debouncing visual-tree scans, and scoping taskbar WinEvent hooks
+- Taskbar control: the hover card now stays cleanly above the taskbar with its left edge aligned to the cursor tip
+
 ## 0.10.9 - 2026-12-10
 
 - Taskbar control: the right-click menu now aligns flush with the pill's right edge, and the hover card opens with its bottom-left corner anchored at the cursor tip
