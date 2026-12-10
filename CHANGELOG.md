@@ -2,6 +2,10 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.9 - 2026-12-10
+
+- Taskbar control: the right-click menu now aligns flush with the pill's right edge, and the hover card opens with its bottom-left corner anchored at the cursor tip
+
 ## 0.10.8 - 2026-12-10
 
 - Taskbar control: the hover card now follows the Glass material without a hard offset shadow, and the "Hide the taskbar control" switch in the right-click menu is no longer clipped at its rounded ends
