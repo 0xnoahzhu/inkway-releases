@@ -2,6 +2,10 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.14 - 2026-12-10
+
+- GO menu: the page icons are now alive while the fan is open, each with its own move: the house hops, the route draws itself and its arrow nudges, the traffic bars bounce, the globe turns, config lines write themselves, the connection pulse beats, rule checks tick in turn, the log cursor blinks and the settings gear ticks round; Routes, Traffic and Connections speed up with live traffic, and everything holds still when Windows animation effects are off
+
 ## 0.10.13 - 2026-12-10
 
 - Taskbar control: the splat's route line now traces itself like a pulse with live traffic, a slow beat for a trickle and quicker as downloads speed up, and holds still when idle, off, in Direct mode, or when Windows animation effects are off; it runs on the compositor, so it costs nothing while still
