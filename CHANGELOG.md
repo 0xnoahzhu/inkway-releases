@@ -2,6 +2,10 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.18 - 2026-12-11
+
+- Mini window: fixed holding and dragging the empty top bar to move the window reliably across window mode switches, DPI changes, and Solid/Glass material changes
+
 ## 0.10.17 - 2026-12-10
 
 - Theme & Glass: switching the accent colour now updates the entire main window immediately across Solid and Glass materials in both Dark and Light themes, including stickers, buttons, switches, chrome edges, links, the GO menu, and the primary route colour
