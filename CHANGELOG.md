@@ -2,6 +2,11 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.17 - 2026-12-10
+
+- Theme & Glass: switching the accent colour now updates the entire main window immediately across Solid and Glass materials in both Dark and Light themes, including stickers, buttons, switches, chrome edges, links, the GO menu, and the primary route colour
+- Taskbar control: the status pill and its right-click menu now follow the chosen accent colour immediately, including while TUN mode is enabled (with the separate TUN badge still highlighted in mint)
+
 ## 0.10.16 - 2026-12-10
 
 - Live ink across the app: the logo's route line in the title bar and the mini window now traces with live traffic, and each page's header icon keeps doing its own move, like the GO menu; it all holds still while the window is hidden or when Windows animation effects are off
