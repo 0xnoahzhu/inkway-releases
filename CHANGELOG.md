@@ -2,6 +2,10 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.19 - 2026-12-11
+
+- Glass mode: aligned accent, team, and Light/Dark theme colour switching with Solid mode across all controls, icons, splats, switches, cached pages, and popups
+
 ## 0.10.18 - 2026-12-11
 
 - Mini window: fixed holding and dragging the empty top bar to move the window reliably across window mode switches, DPI changes, and Solid/Glass material changes
