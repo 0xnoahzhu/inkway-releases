@@ -2,6 +2,10 @@
 
 Release notes for each Inkway version, newest first. Added by the release script.
 
+## 0.10.20 - 2026-12-12
+
+- Taskbar fullscreen avoidance & layer control: anchored the taskbar pill directly on the Windows taskbar Z-order band and added a 3-mode "Window layer" setting ("Follow taskbar", "Lower in fullscreen", "Always on top") in Settings › General and the right-click menu so the pill automatically hides and yields clicks during fullscreen games/videos or auto-hidden taskbars
+
 ## 0.10.19 - 2026-12-11
 
 - Glass mode: aligned accent, team, and Light/Dark theme colour switching with Solid mode across all controls, icons, splats, switches, cached pages, and popups
